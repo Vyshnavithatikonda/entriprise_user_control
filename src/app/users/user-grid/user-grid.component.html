@@ -1,0 +1,23 @@
+<h4>Add New</h4>
+
+<div>
+  <label for="new-name">Name</label><br />
+  <input
+    id="new-name"
+    type="text"
+    [(ngModel)]="newNode.name"
+    name="newName"
+    title="Node name" />
+</div>
+
+<div>
+  <label for="new-type">Type</label><br />
+  <input
+    id="new-type"
+    type="text"
+    [(ngModel)]="newNode.nodeType"
+    name="newType"
+    title="Node type" />
+</div>
+
+<button mat-button (click)="createNode()">Add</button>

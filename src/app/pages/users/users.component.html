@@ -1,0 +1,15 @@
+<h3>Users</h3>
+
+<div style="display: flex; height: 100vh; gap: 16px;">
+
+  <!-- LEFT TREE -->
+  <div style="width: 250px; border-right: 1px solid #ccc; padding: 8px;">
+    <app-user-tree (select)="onTreeSelect($event)"></app-user-tree>
+  </div>
+
+  <!-- RIGHT GRID -->
+  <div style="flex: 1; padding: 16px;">
+    <app-user-grid [groupId]="selectedGroupId"></app-user-grid>
+  </div>
+
+</div>
